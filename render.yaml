@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: autovalue-decision
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: AUTOVALUE_DB_PATH
+        value: /app/data/cloud/autovalue_cloud.db
+      - key: AUTOVALUE_APP_PASSWORD
+        sync: false

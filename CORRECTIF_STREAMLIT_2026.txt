@@ -1,0 +1,7 @@
+Correctif Streamlit 2026
+
+- Remplacement de use_container_width=True par width="stretch".
+- Remplacement de use_container_width=False par width="content".
+- Activation cohérente de CORS avec la protection XSRF.
+
+Les messages affichés auparavant étaient des avertissements, pas des erreurs.

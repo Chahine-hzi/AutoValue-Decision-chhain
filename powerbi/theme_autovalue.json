@@ -1,0 +1,16 @@
+{
+  "name": "AutoValue Decision",
+  "dataColors": [
+    "#FF5D5D",
+    "#33D69F",
+    "#5B8DEF",
+    "#F5C451",
+    "#A78BFA",
+    "#38BDF8",
+    "#FB7185",
+    "#94A3B8"
+  ],
+  "background": "#0B1020",
+  "foreground": "#F4F7FB",
+  "tableAccent": "#FF5D5D"
+}

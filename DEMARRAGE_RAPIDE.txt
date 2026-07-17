@@ -1,0 +1,20 @@
+AUTOVALUE DECISION V3 — DEMARRAGE RAPIDE
+
+1. Ouvre PowerShell dans le dossier.
+2. Lance : init_project.bat
+3. Lance : python migrate_v3.py
+4. Ouvre : start_dashboard.bat
+
+PARTAGER :
+- même Wi-Fi : start_dashboard_network.bat
+- Internet temporaire : start_dashboard_public.bat
+- permanent : lire deploy\DEPLOIEMENT_STREAMLIT_CLOUD.md
+
+POWER BI :
+- lance python export_powerbi_v3.py
+- importe les fichiers de powerbi\data
+
+IMPORTANT :
+- historique ≠ marché en temps réel ;
+- utilise les sources live pour une décision d'achat actuelle ;
+- ne mets jamais une clé API dans un dépôt public.
